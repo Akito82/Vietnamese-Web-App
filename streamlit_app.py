@@ -27,8 +27,8 @@ import word_order
 
 # === CHANGE THESE IMPORTS TO MATCH YOUR ACTUAL FILE NAMES ===
 # If your files are named hangman.py and german_quiz.py:
-import hangman  # Your hangman file
-import german_quiz  # Your quiz file
+import hangman_game  # Your hangman file
+import quiz_game  # Your quiz file
 
 # ============================================
 # PAGE CONFIGURATION
