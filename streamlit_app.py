@@ -22,7 +22,6 @@ except ImportError:
 import gamification
 import my_words
 import slang
-import verb_trainer
 import word_builder
 import word_order
 
@@ -262,10 +261,6 @@ def render_sidebar():
             st.session_state.current_page = "slang"
             st.rerun()
         
-        if st.button("🎓 Verb Trainer", use_container_width=True):
-            st.session_state.current_page = "verb_trainer"
-            st.rerun()
-        
         if st.button("🎮 Games", use_container_width=True):
             st.session_state.current_page = "games"
             st.rerun()
@@ -345,11 +340,6 @@ def render_main_menu():
     with col1:
         if st.button("🎭 Slang", use_container_width=True):
             st.session_state.current_page = "slang"
-            st.rerun()
-    
-    with col2:
-        if st.button("🎓 Verb Trainer", use_container_width=True):
-            st.session_state.current_page = "verb_trainer"
             st.rerun()
     
     with col3:
@@ -614,8 +604,6 @@ def main():
             my_words.render_my_words()
         elif current_page == "slang":
             slang.render_slang()
-        elif current_page == "verb_trainer":
-            verb_trainer.render_verb_trainer()
         elif current_page == "games":
             render_games()
         elif current_page == "hangman":
