@@ -374,7 +374,7 @@ def show_progress_dashboard():
             "word_builder": "🧩 Word Builder",
             "word_order": "🔤 Word Order",
             "hangman": "🪢 Hangman",
-            "german_quiz": "🧠 Quiz",
+            "quiz_game": "🧠 Quiz",
             "my_words": "📖 My Words"
         }
         
