@@ -5,22 +5,31 @@ import json
 import os
 from collections import Counter
 import pandas as pd
-from gtts import gTTS
 import tempfile
 import base64
 import time
 from datetime import datetime
 
-# Import all modules - make sure filenames match exactly
+# Try to import gTTS, but make it optional
+try:
+    from gtts import gTTS
+    TTS_AVAILABLE = True
+except ImportError:
+    TTS_AVAILABLE = False
+    print("gTTS not available - TTS features disabled")
+
+# Import all modules - UPDATE THESE TO MATCH YOUR ACTUAL FILENAMES
 import gamification
 import my_words
 import slang
+import verb_trainer
 import word_builder
 import word_order
 
-# Import game modules with correct filenames
-import hangman_game  # Make sure this file is named hangman_game.py
-import quiz_game     # Make sure this file is named quiz_game.py
+# === CHANGE THESE IMPORTS TO MATCH YOUR ACTUAL FILE NAMES ===
+# If your files are named hangman.py and german_quiz.py:
+import hangman  # Your hangman file
+import german_quiz  # Your quiz file
 
 # ============================================
 # PAGE CONFIGURATION
@@ -103,46 +112,68 @@ def get_random_word():
     return None
 
 # ============================================
-# AUDIO FUNCTIONS (Vietnamese TTS)
+# AUDIO FUNCTIONS (Vietnamese TTS) - OPTIONAL
 # ============================================
 def text_to_speech(text, lang='vi', slow=False):
     """Convert text to speech and return audio bytes"""
+    if not TTS_AVAILABLE:
+        return None
+    
     try:
         tts = gTTS(text=text, lang=lang, slow=slow)
         with tempfile.NamedTemporaryFile(delete=False, suffix='.mp3') as fp:
             tts.save(fp.name)
             with open(fp.name, 'rb') as audio_file:
                 audio_bytes = audio_file.read()
-            os.unlink(fp.name)
+            # Clean up temp file
+            try:
+                os.unlink(fp.name)
+            except:
+                pass
             return audio_bytes
     except Exception as e:
         return None
 
 def get_audio_player(audio_bytes, key=None):
     """Create an HTML5 audio player for the given audio bytes"""
-    if audio_bytes:
-        b64 = base64.b64encode(audio_bytes).decode()
-        audio_html = f"""
-            <audio controls autoplay style="width: 100%; margin-top: 10px;">
-                <source src="data:audio/mp3;base64,{b64}" type="audio/mp3">
-            </audio>
-        """
-        st.markdown(audio_html, unsafe_allow_html=True)
+    if audio_bytes and TTS_AVAILABLE:
+        try:
+            b64 = base64.b64encode(audio_bytes).decode()
+            audio_html = f"""
+                <audio controls autoplay style="width: 100%; margin-top: 10px;">
+                    <source src="data:audio/mp3;base64,{b64}" type="audio/mp3">
+                </audio>
+            """
+            st.markdown(audio_html, unsafe_allow_html=True)
+        except Exception as e:
+            st.warning("🔊 Audio playback unavailable")
 
 def speak_word(word_data):
     """Speak a Vietnamese word"""
+    if not TTS_AVAILABLE:
+        st.info("🔊 Text-to-speech is not available in this environment")
+        return
+    
     vn_word = word_data.get('german', '').strip()
     if vn_word:
         audio_bytes = text_to_speech(vn_word, lang='vi')
         if audio_bytes:
             get_audio_player(audio_bytes, key=f"word_{hash(vn_word)}")
+        else:
+            st.warning("🔊 Could not generate audio")
 
 def speak_sentence(sentence):
     """Speak a Vietnamese sentence"""
+    if not TTS_AVAILABLE:
+        st.info("🔊 Text-to-speech is not available in this environment")
+        return
+    
     if sentence and sentence.strip():
         audio_bytes = text_to_speech(sentence, lang='vi')
         if audio_bytes:
             get_audio_player(audio_bytes, key=f"sentence_{hash(sentence)}")
+        else:
+            st.warning("🔊 Could not generate audio")
 
 # ============================================
 # MY WORDS MANAGER
@@ -231,6 +262,10 @@ def render_sidebar():
             st.session_state.current_page = "slang"
             st.rerun()
         
+        if st.button("🎓 Verb Trainer", use_container_width=True):
+            st.session_state.current_page = "verb_trainer"
+            st.rerun()
+        
         if st.button("🎮 Games", use_container_width=True):
             st.session_state.current_page = "games"
             st.rerun()
@@ -312,6 +347,11 @@ def render_main_menu():
             st.session_state.current_page = "slang"
             st.rerun()
     
+    with col2:
+        if st.button("🎓 Verb Trainer", use_container_width=True):
+            st.session_state.current_page = "verb_trainer"
+            st.rerun()
+    
     with col3:
         if st.button("📊 Progress", use_container_width=True):
             show_progress_dashboard()
@@ -382,7 +422,7 @@ def show_progress_dashboard():
             else:
                 cols[col_idx % 3].info(f"{icon} {achievement.replace('_', ' ').title()} ❌")
             col_idx += 1
-    except:
+    except Exception as e:
         st.warning("Gamification data not available yet. Play some games to start tracking progress!")
 
 def render_vocabulary():
@@ -409,8 +449,11 @@ def render_vocabulary():
                                 st.write(f"**Example:** {word.get('example', '')}")
                             st.caption(f"Source: {word.get('source_deck', 'Unknown')}")
                         with col2:
-                            if st.button("🔊", key=f"search_speak_{word.get('german', '')}_{hash(str(word))}"):
-                                speak_word(word)
+                            if TTS_AVAILABLE:
+                                if st.button("🔊", key=f"search_speak_{word.get('german', '')}_{hash(str(word))}"):
+                                    speak_word(word)
+                            else:
+                                st.caption("🔊 TTS unavailable")
                             
                             if st.button("➕ Add", key=f"search_add_{word.get('german', '')}_{hash(str(word))}"):
                                 manager = MyWordsManager()
@@ -473,8 +516,11 @@ def display_word_card(word):
             st.write(f"**Example:** {example}")
         st.caption(f"Source: {word.get('source_deck', 'Unknown')}")
     with col2:
-        if st.button("🔊 Speak", key=f"random_speak_{hash(vn_word)}"):
-            speak_word(word)
+        if TTS_AVAILABLE:
+            if st.button("🔊 Speak", key=f"random_speak_{hash(vn_word)}"):
+                speak_word(word)
+        else:
+            st.caption("🔊 TTS unavailable")
     
     col3, col4, col5 = st.columns(3)
     with col3:
@@ -568,12 +614,14 @@ def main():
             my_words.render_my_words()
         elif current_page == "slang":
             slang.render_slang()
+        elif current_page == "verb_trainer":
+            verb_trainer.render_verb_trainer()
         elif current_page == "games":
             render_games()
         elif current_page == "hangman":
-            hangman_game.render_hangman_game()
+            hangman.render_hangman_game()
         elif current_page == "quiz":
-            quiz_game.render_quiz_game()
+            german_quiz.render_quiz_game()
         elif current_page == "word_order":
             word_order.render_word_order()
         elif current_page == "word_builder":
