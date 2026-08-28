@@ -18,15 +18,14 @@ except ImportError:
     TTS_AVAILABLE = False
     print("gTTS not available - TTS features disabled")
 
-# Import all modules - UPDATE THESE TO MATCH YOUR ACTUAL FILENAMES
+# Import all modules
 import gamification
 import my_words
 import slang
 import word_builder
 import word_order
 
-# === CHANGE THESE IMPORTS TO MATCH YOUR ACTUAL FILE NAMES ===
-# If your files are named hangman.py and german_quiz.py:
+# Import game modules with their actual filenames
 import hangman_game  # Your hangman file
 import quiz_game  # Your quiz file
 
@@ -374,7 +373,7 @@ def show_progress_dashboard():
             "word_builder": "🧩 Word Builder",
             "word_order": "🔤 Word Order",
             "hangman": "🪢 Hangman",
-            "quiz_game": "🧠 Quiz",
+            "german_quiz": "🧠 Quiz",
             "my_words": "📖 My Words"
         }
         
@@ -607,9 +606,11 @@ def main():
         elif current_page == "games":
             render_games()
         elif current_page == "hangman":
-            hangman.render_hangman_game()
+            # Use the imported module name: hangman_game
+            hangman_game.render_hangman_game()
         elif current_page == "quiz":
-            german_quiz.render_quiz_game()
+            # Use the imported module name: quiz_game
+            quiz_game.render_quiz_game()
         elif current_page == "word_order":
             word_order.render_word_order()
         elif current_page == "word_builder":
