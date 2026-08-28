@@ -1,0 +1,82 @@
+{
+  "test": {
+    "is_valid": false,
+    "error": null,
+    "timestamp": 1768285758.1208758
+  },
+  "pro": {
+    "is_valid": true,
+    "error": null,
+    "timestamp": 1768285761.2518933
+  },
+  "zieren": {
+    "is_valid": true,
+    "error": null,
+    "timestamp": 1768285767.4277337
+  },
+  "duzen": {
+    "is_valid": true,
+    "error": null,
+    "timestamp": 1768285773.405123
+  },
+  "duzieren": {
+    "is_valid": false,
+    "error": null,
+    "timestamp": 1768285791.8191557
+  },
+  "ab": {
+    "is_valid": true,
+    "error": null,
+    "timestamp": 1768384508.8456054
+  },
+  "machen": {
+    "is_valid": true,
+    "error": null,
+    "timestamp": 1768384516.1729283
+  },
+  "bach": {
+    "is_valid": false,
+    "error": null,
+    "timestamp": 1768384524.748278
+  },
+  "bache": {
+    "is_valid": false,
+    "error": null,
+    "timestamp": 1768384548.1655037
+  },
+  "nach": {
+    "is_valid": true,
+    "error": null,
+    "timestamp": 1768384554.6459095
+  },
+  "seite": {
+    "is_valid": false,
+    "error": null,
+    "timestamp": 1768387880.1597464
+  },
+  "anders": {
+    "is_valid": true,
+    "error": null,
+    "timestamp": 1768387884.8671443
+  },
+  "scheide": {
+    "is_valid": true,
+    "error": null,
+    "timestamp": 1768461812.0117166
+  },
+  "scheiden": {
+    "is_valid": true,
+    "error": null,
+    "timestamp": 1768461822.006691
+  },
+  "neid": {
+    "is_valid": true,
+    "error": null,
+    "timestamp": 1768461832.803043
+  },
+  "buch": {
+    "is_valid": true,
+    "error": null,
+    "timestamp": 1771291930.0086708
+  }
+}

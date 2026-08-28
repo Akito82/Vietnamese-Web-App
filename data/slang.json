@@ -1,0 +1,2556 @@
+{
+  "slang_words": [
+    {
+      "vietnamese": "Không sao",
+      "english": "No problem / It's okay"
+    },
+    {
+      "vietnamese": "Chả biết",
+      "english": "No idea"
+    },
+    {
+      "vietnamese": "Đéo biết",
+      "english": "No idea (vulgar)"
+    },
+    {
+      "vietnamese": "Được rồi",
+      "english": "Alright / Okay"
+    },
+    {
+      "vietnamese": "Vãi",
+      "english": "Holy cow / Wow"
+    },
+    {
+      "vietnamese": "Vãi đái",
+      "english": "OMG / No way (lit. pissing)"
+    },
+    {
+      "vietnamese": "Vãi lúa",
+      "english": "OMG / Unbelievable (lit. rice pissing - polite version)"
+    },
+    {
+      "vietnamese": "Đỉnh",
+      "english": "Awesome / Peak"
+    },
+    {
+      "vietnamese": "Chất",
+      "english": "Cool / High quality"
+    },
+    {
+      "vietnamese": "Ngầu",
+      "english": "Cool / Tough"
+    },
+    {
+      "vietnamese": "Xịn",
+      "english": "Genuine / High quality"
+    },
+    {
+      "vietnamese": "Gà",
+      "english": "Noob / Bad at games"
+    },
+    {
+      "vietnamese": "Pro",
+      "english": "Professional / Good at games"
+    },
+    {
+      "vietnamese": "Cày",
+      "english": "To grind / To study/work hard"
+    },
+    {
+      "vietnamese": "Cày game",
+      "english": "To grind in games"
+    },
+    {
+      "vietnamese": "Cày phim",
+      "english": "To binge-watch"
+    },
+    {
+      "vietnamese": "Ăn chơi",
+      "english": "To party / To live it up"
+    },
+    {
+      "vietnamese": "Nhậu",
+      "english": "To drink (alcohol) with friends"
+    },
+    {
+      "vietnamese": "La liếm",
+      "english": "To hang out and eat/drink everywhere"
+    },
+    {
+      "vietnamese": "Tám",
+      "english": "To gossip / To chat"
+    },
+    {
+      "vietnamese": "Buôn dưa lê",
+      "english": "To gossip (lit. selling cucumbers)"
+    },
+    {
+      "vietnamese": "Chém gió",
+      "english": "To bullshit / To talk nonsense"
+    },
+    {
+      "vietnamese": "Nổ",
+      "english": "To brag / To exaggerate"
+    },
+    {
+      "vietnamese": "Vỗ béo",
+      "english": "To flatter / To butter up"
+    },
+    {
+      "vietnamese": "Thả thính",
+      "english": "To flirt (lit. dropping bait)"
+    },
+    {
+      "vietnamese": "Đổ",
+      "english": "To fall for someone (lit. to fall/pour)"
+    },
+    {
+      "vietnamese": "Thính",
+      "english": "Flirtatious comment / Bait"
+    },
+    {
+      "vietnamese": "Crush",
+      "english": "Crush (borrowed word)"
+    },
+    {
+      "vietnamese": "Người yêu",
+      "english": "Boyfriend/Girlfriend"
+    },
+    {
+      "vietnamese": "Bồ",
+      "english": "Boyfriend/Girlfriend (casual)"
+    },
+    {
+      "vietnamese": "Gấu",
+      "english": "Boyfriend/Girlfriend (lit. bear)"
+    },
+    {
+      "vietnamese": "Xe ôm",
+      "english": "Motorbike taxi"
+    },
+    {
+      "vietnamese": "Ôm",
+      "english": "To hug / Also short for xe ôm driver"
+    },
+    {
+      "vietnamese": "Bụi đời",
+      "english": "Street kid / Vagabond"
+    },
+    {
+      "vietnamese": "Đầu gấu",
+      "english": "Bully / Gangster (lit. bear head)"
+    },
+    {
+      "vietnamese": "Mặt sắt",
+      "english": "Poker face / Serious person"
+    },
+    {
+      "vietnamese": "Xạo ke",
+      "english": "Liar"
+    },
+    {
+      "vietnamese": "Ba hoa",
+      "english": "Braggart"
+    },
+    {
+      "vietnamese": "Học tài thi phận",
+      "english": "Studying hard but failing due to luck"
+    },
+    {
+      "vietnamese": "Học tủ",
+      "english": "To study only selected topics (gambling on exam)"
+    },
+    {
+      "vietnamese": "Học gạo",
+      "english": "To study by rote / To cram"
+    },
+    {
+      "vietnamese": "Trốn học",
+      "english": "To skip class"
+    },
+    {
+      "vietnamese": "Cắt lớp",
+      "english": "To cut class"
+    },
+    {
+      "vietnamese": "Quay cóp",
+      "english": "To cheat on a test"
+    },
+    {
+      "vietnamese": "Phao",
+      "english": "Cheat sheet"
+    },
+    {
+      "vietnamese": "Trúng tủ",
+      "english": "To have studied exactly what's on the exam"
+    },
+    {
+      "vietnamese": "Trượt vỏ chuối",
+      "english": "To fail unexpectedly (lit. slipping on banana peel)"
+    },
+    {
+      "vietnamese": "Đú",
+      "english": "To try too hard to fit in / To show off"
+    },
+    {
+      "vietnamese": "Sống ảo",
+      "english": "Living for social media / Fake life"
+    },
+    {
+      "vietnamese": "Like dạo",
+      "english": "To randomly like posts while scrolling"
+    },
+    {
+      "vietnamese": "Seo",
+      "english": "So (as in 'so what?')"
+    },
+    {
+      "vietnamese": "Rén",
+      "english": "Scared / Chicken"
+    },
+    {
+      "vietnamese": "Gà mờ",
+      "english": "Amateur / Noob"
+    },
+    {
+      "vietnamese": "Cà chớn",
+      "english": "Rude / Impolite"
+    },
+    {
+      "vietnamese": "Lầy",
+      "english": "Silly / Goofy / Not taking things seriously"
+    },
+    {
+      "vietnamese": "Bựa",
+      "english": "Gross / Low-class / Corny"
+    },
+    {
+      "vietnamese": "Xàm xí",
+      "english": "Nonsense / Ridiculous"
+    },
+    {
+      "vietnamese": "Nhạt",
+      "english": "Boring (lit. bland)"
+    },
+    {
+      "vietnamese": "Muối",
+      "english": "Salty / Jealous"
+    },
+    {
+      "vietnamese": "Chua",
+      "english": "Sour / Bitter / Resentful"
+    },
+    {
+      "vietnamese": "Ngọt",
+      "english": "Sweet / Smooth talk"
+    },
+    {
+      "vietnamese": "Mặn",
+      "english": "Salty / Cheesy jokes"
+    },
+    {
+      "vietnamese": "Cay",
+      "english": "Spicy / Frustrated"
+    },
+    {
+      "vietnamese": "Cạn lời",
+      "english": "Speechless (negative)"
+    },
+    {
+      "vietnamese": "Hết nói nổi",
+      "english": "Can't even talk (from frustration)"
+    },
+    {
+      "vietnamese": "Thốn",
+      "english": "Painful / Cringey"
+    },
+    {
+      "vietnamese": "Chán",
+      "english": "Boring / Tired of"
+    },
+    {
+      "vietnamese": "Ngán",
+      "english": "Sick of / Fed up"
+    },
+    {
+      "vietnamese": "Ngầu đít",
+      "english": "Scary / Intense"
+    },
+    {
+      "vietnamese": "Ảo",
+      "english": "Fake / Unreal"
+    },
+    {
+      "vietnamese": "Ma",
+      "english": "Ghost / Suspicious person"
+    },
+    {
+      "vietnamese": "Cú",
+      "english": "Surprising / Unexpected"
+    },
+    {
+      "vietnamese": "Sốc",
+      "english": "Shocked"
+    },
+    {
+      "vietnamese": "Ngỡ ngàng",
+      "english": "Amazed / Surprised"
+    },
+    {
+      "vietnamese": "Choáng",
+      "english": "Overwhelmed / Shocked"
+    },
+    {
+      "vietnamese": "Ngất",
+      "english": "Fainting from shock"
+    },
+    {
+      "vietnamese": "Phê",
+      "english": "High / Intoxicated / Really good"
+    },
+    {
+      "vietnamese": "Ngon",
+      "english": "Delicious / Good (slang for anything good)"
+    },
+    {
+      "vietnamese": "Bắt",
+      "english": "Cool / Interesting (from 'bắt mắt' - eye-catching)"
+    },
+    {
+      "vietnamese": "Hợp",
+      "english": "Compatible / Fitting"
+    },
+    {
+      "vietnamese": "Tủ",
+      "english": "Specialty / Strong suit"
+    },
+    {
+      "vietnamese": "Khoái",
+      "english": "To like / To enjoy"
+    },
+    {
+      "vietnamese": "Mê",
+      "english": "To be crazy about"
+    },
+    {
+      "vietnamese": "Nghiện",
+      "english": "Addicted to"
+    },
+    {
+      "vietnamese": "Ghiền",
+      "english": "Addicted (Southern dialect)"
+    },
+    {
+      "vietnamese": "Đã",
+      "english": "Satisfying / Awesome"
+    },
+    {
+      "vietnamese": "Đã lắm",
+      "english": "So satisfying / Awesome"
+    },
+    {
+      "vietnamese": "Sướng",
+      "english": "Happy / Pleasurable"
+    },
+    {
+      "vietnamese": "Khổ",
+      "english": "Miserable / Suffering"
+    },
+    {
+      "vietnamese": "Khổ thân",
+      "english": "Poor thing / Poor you"
+    },
+    {
+      "vietnamese": "Xui",
+      "english": "Unlucky"
+    },
+    {
+      "vietnamese": "Hên",
+      "english": "Lucky (Southern)"
+    },
+    {
+      "vietnamese": "May",
+      "english": "Lucky (Northern)"
+    },
+    {
+      "vietnamese": "Rủi",
+      "english": "Unlucky"
+    },
+    {
+      "vietnamese": "Đen",
+      "english": "Unlucky (lit. black)"
+    },
+    {
+      "vietnamese": "Đỏ",
+      "english": "Lucky (lit. red)"
+    },
+    {
+      "vietnamese": "Hên xui",
+      "english": "Hit or miss / Luck of the draw"
+    },
+    {
+      "vietnamese": "Chơi",
+      "english": "To play / To hang out"
+    },
+    {
+      "vietnamese": "Đi chơi",
+      "english": "To go out / To hang out"
+    },
+    {
+      "vietnamese": "Đi bụi",
+      "english": "To go backpacking / To travel rough"
+    },
+    {
+      "vietnamese": "Đi phượt",
+      "english": "To go on an adventure trip (usually by motorbike)"
+    },
+    {
+      "vietnamese": "Phượt thủ",
+      "english": "Adventure traveler"
+    },
+    {
+      "vietnamese": "Xả láng",
+      "english": "To go all out / No holds barred"
+    },
+    {
+      "vietnamese": "Cháy túi",
+      "english": "Broke (lit. burned pocket)"
+    },
+    {
+      "vietnamese": "Hết tiền",
+      "english": "Out of money"
+    },
+    {
+      "vietnamese": "Xin đểu",
+      "english": "To beg / To mooch"
+    },
+    {
+      "vietnamese": "Chôm chỉa",
+      "english": "To steal / To pilfer"
+    },
+    {
+      "vietnamese": "Cắn",
+      "english": "To steal (lit. bite)"
+    },
+    {
+      "vietnamese": "Cắm",
+      "english": "To pawn"
+    },
+    {
+      "vietnamese": "Cầm đồ",
+      "english": "Pawn shop"
+    },
+    {
+      "vietnamese": "Vay nóng",
+      "english": "To borrow money urgently (usually with high interest)"
+    },
+    {
+      "vietnamese": "Nợ nần",
+      "english": "Debt"
+    },
+    {
+      "vietnamese": "Quịt",
+      "english": "To not pay back debt"
+    },
+    {
+      "vietnamese": "Xù",
+      "english": "To dodge / To not pay"
+    },
+    {
+      "vietnamese": "Bùng",
+      "english": "To run away without paying"
+    },
+    {
+      "vietnamese": "Chạy làn",
+      "english": "To flee / To run away"
+    },
+    {
+      "vietnamese": "Cao chạy xa bay",
+      "english": "To flee far away"
+    },
+    {
+      "vietnamese": "Biến",
+      "english": "Get lost / Disappear"
+    },
+    {
+      "vietnamese": "Cút",
+      "english": "Get out (vulgar)"
+    },
+    {
+      "vietnamese": "Xéo",
+      "english": "Get lost / Scram"
+    },
+    {
+      "vietnamese": "Đi đi",
+      "english": "Go away"
+    },
+    {
+      "vietnamese": "Ở lại",
+      "english": "Stay"
+    },
+    {
+      "vietnamese": "Nhập hội",
+      "english": "Join the group"
+    },
+    {
+      "vietnamese": "Chơi hội",
+      "english": "To hang out with the group"
+    },
+    {
+      "vietnamese": "Bạn thân",
+      "english": "Best friend"
+    },
+    {
+      "vietnamese": "Bạn nối khố",
+      "english": "Childhood best friend (lit. connected pants)"
+    },
+    {
+      "vietnamese": "Anh em kết nghĩa",
+      "english": "Sworn brothers"
+    },
+    {
+      "vietnamese": "Chị em kết nghĩa",
+      "english": "Sworn sisters"
+    },
+    {
+      "vietnamese": "Anh em cốt cán",
+      "english": "Core group / Inner circle"
+    },
+    {
+      "vietnamese": "Cạ cứng",
+      "english": "Close friend / Partner in crime"
+    },
+    {
+      "vietnamese": "Cạ",
+      "english": "Friend / Buddy"
+    },
+    {
+      "vietnamese": "Ông bạn già",
+      "english": "Old friend"
+    },
+    {
+      "vietnamese": "Bà bạn già",
+      "english": "Old female friend"
+    },
+    {
+      "vietnamese": "Chí chóe",
+      "english": "To argue / To quarrel"
+    },
+    {
+      "vietnamese": "Cãi nhau",
+      "english": "To argue"
+    },
+    {
+      "vietnamese": "Đấu khẩu",
+      "english": "To have a verbal fight"
+    },
+    {
+      "vietnamese": "Đụng độ",
+      "english": "To clash"
+    },
+    {
+      "vietnamese": "Bất hòa",
+      "english": "Disagreement"
+    },
+    {
+      "vietnamese": "Giận",
+      "english": "Angry / Mad"
+    },
+    {
+      "vietnamese": "Hờn",
+      "english": "To be in a huff / To sulk"
+    },
+    {
+      "vietnamese": "Dỗi",
+      "english": "To be upset / To sulk (especially in relationships)"
+    },
+    {
+      "vietnamese": "Làm lành",
+      "english": "To make up (after a fight)"
+    },
+    {
+      "vietnamese": "Bắt đền",
+      "english": "To demand compensation / To blame"
+    },
+    {
+      "vietnamese": "Xin lỗi",
+      "english": "Sorry"
+    },
+    {
+      "vietnamese": "Tha lỗi",
+      "english": "To forgive"
+    },
+    {
+      "vietnamese": "Bỏ qua",
+      "english": "To let it go"
+    },
+    {
+      "vietnamese": "Quên đi",
+      "english": "Forget it"
+    },
+    {
+      "vietnamese": "Kệ",
+      "english": "Whatever / I don't care"
+    },
+    {
+      "vietnamese": "Kệ mày",
+      "english": "I don't care about you"
+    },
+    {
+      "vietnamese": "Mặc kệ",
+      "english": "To ignore / To not care"
+    },
+    {
+      "vietnamese": "Thây kệ",
+      "english": "To not give a damn"
+    },
+    {
+      "vietnamese": "Lơ",
+      "english": "To ignore"
+    },
+    {
+      "vietnamese": "Phớt lờ",
+      "english": "To pretend not to notice"
+    },
+    {
+      "vietnamese": "Làm lơ",
+      "english": "To act oblivious"
+    },
+    {
+      "vietnamese": "Giả vờ",
+      "english": "To pretend"
+    },
+    {
+      "vietnamese": "Giả điếc",
+      "english": "To pretend to be deaf"
+    },
+    {
+      "vietnamese": "Giả mù",
+      "english": "To pretend to be blind"
+    },
+    {
+      "vietnamese": "Điếc không sợ súng",
+      "english": "To be oblivious to danger"
+    },
+    {
+      "vietnamese": "Liều",
+      "english": "Reckless / To take a risk"
+    },
+    {
+      "vietnamese": "Liều mạng",
+      "english": "To risk one's life"
+    },
+    {
+      "vietnamese": "Cả gan",
+      "english": "Daring / Audacious"
+    },
+    {
+      "vietnamese": "Táo bạo",
+      "english": "Bold"
+    },
+    {
+      "vietnamese": "Nhát gan",
+      "english": "Cowardly"
+    },
+    {
+      "vietnamese": "Nhát như thỏ đế",
+      "english": "Scaredy-cat (lit. scared like a rabbit)"
+    },
+    {
+      "vietnamese": "Yếu bóng vía",
+      "english": "Easily scared (lit. weak shadow)"
+    },
+    {
+      "vietnamese": "Mất mặt",
+      "english": "To lose face / Embarrassed"
+    },
+    {
+      "vietnamese": "Mất dạy",
+      "english": "Rude / Ill-mannered"
+    },
+    {
+      "vietnamese": "Mất nết",
+      "english": "To lose one's virtue / Immoral"
+    },
+    {
+      "vietnamese": "Hư hỏng",
+      "english": "Spoiled / Corrupted"
+    },
+    {
+      "vietnamese": "Hư đốn",
+      "english": "Naughty / Bad (for children)"
+    },
+    {
+      "vietnamese": "Nghịch ngợm",
+      "english": "Mischievous"
+    },
+    {
+      "vietnamese": "Phá phách",
+      "english": "To cause trouble / To mess around"
+    },
+    {
+      "vietnamese": "Quậy",
+      "english": "To cause chaos / To mess around"
+    },
+    {
+      "vietnamese": "Quậy tưng",
+      "english": "To cause a ruckus"
+    },
+    {
+      "vietnamese": "Lộn xộn",
+      "english": "Messy / Chaotic"
+    },
+    {
+      "vietnamese": "Bừa bộn",
+      "english": "Messy / Untidy"
+    },
+    {
+      "vietnamese": "Bát nháo",
+      "english": "Chaotic / In disarray"
+    },
+    {
+      "vietnamese": "Rối rắm",
+      "english": "Complicated / Tangled"
+    },
+    {
+      "vietnamese": "Rắc rối",
+      "english": "Troublesome"
+    },
+    {
+      "vietnamese": "Phiền phức",
+      "english": "Bothersome"
+    },
+    {
+      "vietnamese": "Nhọc nhằn",
+      "english": "Difficult / Arduous"
+    },
+    {
+      "vietnamese": "Vất vả",
+      "english": "Hard work / Strenuous"
+    },
+    {
+      "vietnamese": "Cực",
+      "english": "Extreme / Hard"
+    },
+    {
+      "vietnamese": "Cực kỳ",
+      "english": "Extremely"
+    },
+    {
+      "vietnamese": "Hơi bị",
+      "english": "Very / Extremely (slang)"
+    },
+    {
+      "vietnamese": "Hơi bị nhiều",
+      "english": "A whole lot"
+    },
+    {
+      "vietnamese": "Hơi bị lâu",
+      "english": "A very long time"
+    },
+    {
+      "vietnamese": "Khủng khiếp",
+      "english": "Terrible / Horrible"
+    },
+    {
+      "vietnamese": "Kinh khủng",
+      "english": "Terrible / Horrible"
+    },
+    {
+      "vietnamese": "Kinh hoàng",
+      "english": "Horrifying"
+    },
+    {
+      "vietnamese": "Kinh dị",
+      "english": "Horror / Terrifying"
+    },
+    {
+      "vietnamese": "Dị",
+      "english": "Strange / Weird"
+    },
+    {
+      "vietnamese": "Dị hợm",
+      "english": "Bizarre / Freaky"
+    },
+    {
+      "vietnamese": "Kỳ cục",
+      "english": "Odd / Peculiar"
+    },
+    {
+      "vietnamese": "Kỳ lạ",
+      "english": "Strange"
+    },
+    {
+      "vietnamese": "Lạ lùng",
+      "english": "Strange / Unusual"
+    },
+    {
+      "vietnamese": "Lạ đời",
+      "english": "Strange / Unheard of"
+    },
+    {
+      "vietnamese": "Láo",
+      "english": "Insolent / Disrespectful"
+    },
+    {
+      "vietnamese": "Láo toét",
+      "english": "Very insolent"
+    },
+    {
+      "vietnamese": "Hỗn",
+      "english": "Rude / Disrespectful (to elders)"
+    },
+    {
+      "vietnamese": "Lếu láo",
+      "english": "Disrespectful / Cheeky"
+    },
+    {
+      "vietnamese": "Trơ trẽn",
+      "english": "Shameless"
+    },
+    {
+      "vietnamese": "Mặt dày",
+      "english": "Shameless (lit. thick face)"
+    },
+    {
+      "vietnamese": "Trơ mặt",
+      "english": "To have no shame"
+    },
+    {
+      "vietnamese": "Mất dạy",
+      "english": "Ill-mannered / Rude"
+    },
+    {
+      "vietnamese": "Vô duyên",
+      "english": "Awkward / Socially inept"
+    },
+    {
+      "vietnamese": "Vô văn hóa",
+      "english": "Uncultured / Rude"
+    },
+    {
+      "vietnamese": "Quê",
+      "english": "Embarrassing / Country bumpkin"
+    },
+    {
+      "vietnamese": "Quê mùa",
+      "english": "Rustic / Unsophisticated"
+    },
+    {
+      "vietnamese": "Nhà quê",
+      "english": "Country person (sometimes derogatory)"
+    },
+    {
+      "vietnamese": "Tỉnh",
+      "english": "Provincial / From the countryside"
+    },
+    {
+      "vietnamese": "Thành phố",
+      "english": "City person"
+    },
+    {
+      "vietnamese": "Sài Gòn",
+      "english": "Saigon / HCMC"
+    },
+    {
+      "vietnamese": "Hà Nội",
+      "english": "Hanoi"
+    },
+    {
+      "vietnamese": "Bắc kỳ",
+      "english": "Northern person (sometimes derogatory from Southerners)"
+    },
+    {
+      "vietnamese": "Nam kỳ",
+      "english": "Southern person"
+    },
+    {
+      "vietnamese": "Trung kỳ",
+      "english": "Central person"
+    },
+    {
+      "vietnamese": "Người Bắc",
+      "english": "Northern person"
+    },
+    {
+      "vietnamese": "Người Trung",
+      "english": "Central person"
+    },
+    {
+      "vietnamese": "Người Nam",
+      "english": "Southern person"
+    },
+    {
+      "vietnamese": "Giọng Bắc",
+      "english": "Northern accent"
+    },
+    {
+      "vietnamese": "Giọng Trung",
+      "english": "Central accent"
+    },
+    {
+      "vietnamese": "Giọng Nam",
+      "english": "Southern accent"
+    },
+    {
+      "vietnamese": "Nặng",
+      "english": "Heavy accent"
+    },
+    {
+      "vietnamese": "Nhẹ",
+      "english": "Light accent"
+    },
+    {
+      "vietnamese": "Lơ lớ",
+      "english": "Foreign accent (especially Westerners speaking Vietnamese)"
+    },
+    {
+      "vietnamese": "Tây",
+      "english": "Westerner / French"
+    },
+    {
+      "vietnamese": "Mỹ",
+      "english": "American"
+    },
+    {
+      "vietnamese": "Tàu",
+      "english": "Chinese (sometimes derogatory)"
+    },
+    {
+      "vietnamese": "Hàn",
+      "english": "Korean"
+    },
+    {
+      "vietnamese": "Nhật",
+      "english": "Japanese"
+    },
+    {
+      "vietnamese": "Việt kiều",
+      "english": "Overseas Vietnamese"
+    },
+    {
+      "vietnamese": "Tây ba lô",
+      "english": "Backpacker tourist"
+    },
+    {
+      "vietnamese": "Bụi đời Tây",
+      "english": "Western vagabond"
+    },
+    {
+      "vietnamese": "Hàng",
+      "english": "Goods / Things / Stuff (slang for anything)"
+    },
+    {
+      "vietnamese": "Hàng độc",
+      "english": "Unique / One of a kind"
+    },
+    {
+      "vietnamese": "Hàng hiệu",
+      "english": "Brand name goods"
+    },
+    {
+      "vietnamese": "Hàng nhái",
+      "english": "Fake goods / Knockoffs"
+    },
+    {
+      "vietnamese": "Hàng fake",
+      "english": "Fake goods"
+    },
+    {
+      "vietnamese": "Hàng real",
+      "english": "Real / Genuine goods"
+    },
+    {
+      "vietnamese": "Xịn",
+      "english": "Genuine / High quality"
+    },
+    {
+      "vietnamese": "Dỏm",
+      "english": "Fake / Low quality"
+    },
+    {
+      "vietnamese": "Rởm",
+      "english": "Fake / Cheap"
+    },
+    {
+      "vietnamese": "Oách",
+      "english": "Fancy / Classy"
+    },
+    {
+      "vietnamese": "Sang chảnh",
+      "english": "Luxurious / Fancy"
+    },
+    {
+      "vietnamese": "Chảnh",
+      "english": "Snobbish / Stuck up"
+    },
+    {
+      "vietnamese": "Chảnh chọe",
+      "english": "Very snobbish"
+    },
+    {
+      "vietnamese": "Lên mặt",
+      "english": "To put on airs"
+    },
+    {
+      "vietnamese": "Lên voi",
+      "english": "To get on a high horse"
+    },
+    {
+      "vietnamese": "Xuống chó",
+      "english": "To fall from grace / To hit rock bottom"
+    },
+    {
+      "vietnamese": "Khinh",
+      "english": "To look down on"
+    },
+    {
+      "vietnamese": "Khinh người",
+      "english": "To look down on others"
+    },
+    {
+      "vietnamese": "Coi thường",
+      "english": "To despise / To underestimate"
+    },
+    {
+      "vietnamese": "Xem thường",
+      "english": "To underestimate"
+    },
+    {
+      "vietnamese": "Miệt thị",
+      "english": "To scorn / To disdain"
+    },
+    {
+      "vietnamese": "Chê bai",
+      "english": "To criticize / To mock"
+    },
+    {
+      "vietnamese": "Chê",
+      "english": "To dislike / To criticize"
+    },
+    {
+      "vietnamese": "Khen",
+      "english": "To praise"
+    },
+    {
+      "vietnamese": "Khen ngợi",
+      "english": "To compliment"
+    },
+    {
+      "vietnamese": "Ủng hộ",
+      "english": "To support"
+    },
+    {
+      "vietnamese": "Phản đối",
+      "english": "To oppose"
+    },
+    {
+      "vietnamese": "Chống đối",
+      "english": "To resist / To oppose"
+    },
+    {
+      "vietnamese": "Nổi loạn",
+      "english": "Rebellious"
+    },
+    {
+      "vietnamese": "Nổi khùng",
+      "english": "To get angry / To freak out"
+    },
+    {
+      "vietnamese": "Nổi điên",
+      "english": "To go crazy / To get mad"
+    },
+    {
+      "vietnamese": "Nổi máu",
+      "english": "To get hot-headed"
+    },
+    {
+      "vietnamese": "Nóng máu",
+      "english": "Hot-headed"
+    },
+    {
+      "vietnamese": "Máu chiến",
+      "english": "Eager to fight / Aggressive"
+    },
+    {
+      "vietnamese": "Máu me",
+      "english": "Bloodthirsty"
+    },
+    {
+      "vietnamese": "Hăng máu",
+      "english": "Overexcited / Pumped up"
+    },
+    {
+      "vietnamese": "Xông vào",
+      "english": "To charge in"
+    },
+    {
+      "vietnamese": "Xông đất",
+      "english": "First visitor of the New Year"
+    },
+    {
+      "vietnamese": "Xông pha",
+      "english": "To venture / To brave"
+    },
+    {
+      "vietnamese": "Liều xông",
+      "english": "To take a risk"
+    },
+    {
+      "vietnamese": "Chịu chơi",
+      "english": "Game for anything / Up for it"
+    },
+    {
+      "vietnamese": "Chịu chi",
+      "english": "Willing to spend"
+    },
+    {
+      "vietnamese": "Chịu đựng",
+      "english": "To endure"
+    },
+    {
+      "vietnamese": "Chịu thua",
+      "english": "To admit defeat"
+    },
+    {
+      "vietnamese": "Chịu",
+      "english": "To accept / To give up"
+    },
+    {
+      "vietnamese": "Bó tay",
+      "english": "Hands tied / Can't do anything"
+    },
+    {
+      "vietnamese": "Bó tay chấm com",
+      "english": "Completely helpless (internet slang)"
+    },
+    {
+      "vietnamese": "Hết cách",
+      "english": "No way / No solution"
+    },
+    {
+      "vietnamese": "Hết cứu",
+      "english": "Hopeless / Can't be saved"
+    },
+    {
+      "vietnamese": "Chào thua",
+      "english": "To surrender"
+    },
+    {
+      "vietnamese": "Đầu hàng",
+      "english": "To surrender"
+    },
+    {
+      "vietnamese": "Xin hàng",
+      "english": "To give up / To surrender"
+    },
+    {
+      "vietnamese": "Xin thua",
+      "english": "To admit defeat"
+    },
+    {
+      "vietnamese": "Thua cuộc",
+      "english": "To lose"
+    },
+    {
+      "vietnamese": "Thắng cuộc",
+      "english": "To win"
+    },
+    {
+      "vietnamese": "Thắng lợi",
+      "english": "Victory"
+    },
+    {
+      "vietnamese": "Thất bại",
+      "english": "Failure"
+    },
+    {
+      "vietnamese": "Thành công",
+      "english": "Success"
+    },
+    {
+      "vietnamese": "Đạt",
+      "english": "To achieve / To pass"
+    },
+    {
+      "vietnamese": "Trượt",
+      "english": "To fail"
+    },
+    {
+      "vietnamese": "Rớt",
+      "english": "To fail / To drop (Southern)"
+    },
+    {
+      "vietnamese": "Đậu",
+      "english": "To pass (Southern, lit. bean/peas - pun on đỗ/đậu)"
+    },
+    {
+      "vietnamese": "Đỗ",
+      "english": "To pass (Northern)"
+    },
+    {
+      "vietnamese": "Thi đỗ",
+      "english": "To pass an exam"
+    },
+    {
+      "vietnamese": "Thi trượt",
+      "english": "To fail an exam"
+    },
+    {
+      "vietnamese": "Ôn thi",
+      "english": "To study for exams"
+    },
+    {
+      "vietnamese": "Luyện thi",
+      "english": "To cram for exams"
+    },
+    {
+      "vietnamese": "Lò luyện thi",
+      "english": "Cram school / Exam prep center"
+    },
+    {
+      "vietnamese": "Học thêm",
+      "english": "Extra classes / Tutoring"
+    },
+    {
+      "vietnamese": "Dạy thêm",
+      "english": "Private tutoring"
+    },
+    {
+      "vietnamese": "Gia sư",
+      "english": "Tutor"
+    },
+    {
+      "vietnamese": "Sinh viên",
+      "english": "University student"
+    },
+    {
+      "vietnamese": "Học sinh",
+      "english": "Pupil / Student (K-12)"
+    },
+    {
+      "vietnamese": "Học trò",
+      "english": "Student (traditional)"
+    },
+    {
+      "vietnamese": "Môn đồ",
+      "english": "Disciple / Follower"
+    },
+    {
+      "vietnamese": "Đệ tử",
+      "english": "Disciple"
+    },
+    {
+      "vietnamese": "Sư phụ",
+      "english": "Master / Teacher (martial arts)"
+    },
+    {
+      "vietnamese": "Thầy",
+      "english": "Teacher / Master"
+    },
+    {
+      "vietnamese": "Cô",
+      "english": "Female teacher"
+    },
+    {
+      "vietnamese": "Bạn học",
+      "english": "Classmate"
+    },
+    {
+      "vietnamese": "Đồng môn",
+      "english": "Fellow student / Schoolmate"
+    },
+    {
+      "vietnamese": "Khóa trên",
+      "english": "Upperclassman"
+    },
+    {
+      "vietnamese": "Khóa dưới",
+      "english": "Underclassman"
+    },
+    {
+      "vietnamese": "Đàn anh",
+      "english": "Senior / Elder brother"
+    },
+    {
+      "vietnamese": "Đàn chị",
+      "english": "Senior / Elder sister"
+    },
+    {
+      "vietnamese": "Đàn em",
+      "english": "Junior / Younger sibling/follower"
+    },
+    {
+      "vietnamese": "Anh trai",
+      "english": "Older brother"
+    },
+    {
+      "vietnamese": "Chị gái",
+      "english": "Older sister"
+    },
+    {
+      "vietnamese": "Em trai",
+      "english": "Younger brother"
+    },
+    {
+      "vietnamese": "Em gái",
+      "english": "Younger sister"
+    },
+    {
+      "vietnamese": "Ba",
+      "english": "Dad"
+    },
+    {
+      "vietnamese": "Má",
+      "english": "Mom (Southern)"
+    },
+    {
+      "vietnamese": "Mẹ",
+      "english": "Mom (Northern)"
+    },
+    {
+      "vietnamese": "Bố",
+      "english": "Dad (Northern)"
+    },
+    {
+      "vietnamese": "Cha",
+      "english": "Father (formal)"
+    },
+    {
+      "vietnamese": "Mẹ già",
+      "english": "Old mother / Mom (affectionate)"
+    },
+    {
+      "vietnamese": "Ba già",
+      "english": "Old dad / Dad (affectionate)"
+    },
+    {
+      "vietnamese": "Ông già",
+      "english": "Old man / Father"
+    },
+    {
+      "vietnamese": "Bà già",
+      "english": "Old woman / Mother"
+    },
+    {
+      "vietnamese": "Cụ già",
+      "english": "Very old person"
+    },
+    {
+      "vietnamese": "Người già",
+      "english": "Elderly person"
+    },
+    {
+      "vietnamese": "Trẻ con",
+      "english": "Childish / Kid"
+    },
+    {
+      "vietnamese": "Con nít",
+      "english": "Child / Kid (Southern)"
+    },
+    {
+      "vietnamese": "Trẻ trâu",
+      "english": "Immature youth / Edgy teen (derogatory)"
+    },
+    {
+      "vietnamese": "Thanh niên",
+      "english": "Young person / Youth"
+    },
+    {
+      "vietnamese": "Thiếu niên",
+      "english": "Teenager"
+    },
+    {
+      "vietnamese": "Người lớn",
+      "english": "Adult"
+    },
+    {
+      "vietnamese": "Người trưởng thành",
+      "english": "Adult / Mature person"
+    },
+    {
+      "vietnamese": "Trưởng thành",
+      "english": "Mature"
+    },
+    {
+      "vietnamese": "Chín chắn",
+      "english": "Mature / Thoughtful"
+    },
+    {
+      "vietnamese": "Non nớt",
+      "english": "Immature / Young"
+    },
+    {
+      "vietnamese": "Khôn",
+      "english": "Smart / Wise"
+    },
+    {
+      "vietnamese": "Khôn ngoan",
+      "english": "Wise / Clever"
+    },
+    {
+      "vietnamese": "Khôn lỏi",
+      "english": "Sly / Cunning"
+    },
+    {
+      "vietnamese": "Ranh mãnh",
+      "english": "Cunning / Sly"
+    },
+    {
+      "vietnamese": "Mưu mẹo",
+      "english": "Scheming / Tricky"
+    },
+    {
+      "vietnamese": "Xảo quyệt",
+      "english": "Cunning / Crafty"
+    },
+    {
+      "vietnamese": "Quỷ quyệt",
+      "english": "Devilish / Wicked"
+    },
+    {
+      "vietnamese": "Gian xảo",
+      "english": "Deceitful"
+    },
+    {
+      "vietnamese": "Gian lận",
+      "english": "Cheating / Fraud"
+    },
+    {
+      "vietnamese": "Gian nan",
+      "english": "Difficult / Arduous"
+    },
+    {
+      "vietnamese": "Gian khổ",
+      "english": "Hardship"
+    },
+    {
+      "vietnamese": "Gian truân",
+      "english": "Hardship / Ordeal"
+    },
+    {
+      "vietnamese": "Gian nguy",
+      "english": "Dangerous / Perilous"
+    },
+    {
+      "vietnamese": "Gian hiểm",
+      "english": "Treacherous"
+    },
+    {
+      "vietnamese": "Gian ác",
+      "english": "Evil / Wicked"
+    },
+    {
+      "vietnamese": "Ác",
+      "english": "Evil / Mean"
+    },
+    {
+      "vietnamese": "Ác độc",
+      "english": "Vicious / Malicious"
+    },
+    {
+      "vietnamese": "Độc ác",
+      "english": "Cruel"
+    },
+    {
+      "vietnamese": "Tàn ác",
+      "english": "Brutal"
+    },
+    {
+      "vietnamese": "Tàn nhẫn",
+      "english": "Merciless"
+    },
+    {
+      "vietnamese": "Nhẫn tâm",
+      "english": "Heartless"
+    },
+    {
+      "vietnamese": "Vô tâm",
+      "english": "Inconsiderate / Thoughtless"
+    },
+    {
+      "vietnamese": "Vô tình",
+      "english": "Unintentional / By accident"
+    },
+    {
+      "vietnamese": "Vô ý",
+      "english": "Careless / Inadvertent"
+    },
+    {
+      "vietnamese": "Cẩu thả",
+      "english": "Sloppy / Careless"
+    },
+    {
+      "vietnamese": "Qua loa",
+      "english": "Perfunctory / Half-hearted"
+    },
+    {
+      "vietnamese": "Đại khái",
+      "english": "General / Approximate / Careless"
+    },
+    {
+      "vietnamese": "Lơ là",
+      "english": "Negligent / Lax"
+    },
+    {
+      "vietnamese": "Lười",
+      "english": "Lazy"
+    },
+    {
+      "vietnamese": "Lười biếng",
+      "english": "Lazy"
+    },
+    {
+      "vietnamese": "Lười nhác",
+      "english": "Lazy / Idle"
+    },
+    {
+      "vietnamese": "Biếng",
+      "english": "Lazy / Reluctant"
+    },
+    {
+      "vietnamese": "Làm biếng",
+      "english": "To be lazy (Southern)"
+    },
+    {
+      "vietnamese": "Lười chảy thây",
+      "english": "Lazy to the point of rotting"
+    },
+    {
+      "vietnamese": "Lười như hủi",
+      "english": "Lazy as a leper"
+    },
+    {
+      "vietnamese": "Siêng",
+      "english": "Diligent"
+    },
+    {
+      "vietnamese": "Siêng năng",
+      "english": "Diligent / Hardworking"
+    },
+    {
+      "vietnamese": "Chăm chỉ",
+      "english": "Hardworking"
+    },
+    {
+      "vietnamese": "Cần cù",
+      "english": "Industrious"
+    },
+    {
+      "vietnamese": "Chịu khó",
+      "english": "Willing to work hard"
+    },
+    {
+      "vietnamese": "Chăm",
+      "english": "Attentive / To take care of"
+    },
+    {
+      "vietnamese": "Lo",
+      "english": "To worry / To take care of"
+    },
+    {
+      "vietnamese": "Lo lắng",
+      "english": "Worried / Anxious"
+    },
+    {
+      "vietnamese": "Âu lo",
+      "english": "Worried / Concerned"
+    },
+    {
+      "vietnamese": "Ưu tư",
+      "english": "Thoughtful / Melancholic"
+    },
+    {
+      "vietnamese": "Sầu",
+      "english": "Sad / Melancholic"
+    },
+    {
+      "vietnamese": "Buồn",
+      "english": "Sad"
+    },
+    {
+      "vietnamese": "Buồn bã",
+      "english": "Miserable"
+    },
+    {
+      "vietnamese": "Buồn thiu",
+      "english": "Very sad / Droopy"
+    },
+    {
+      "vietnamese": "Buồn tênh",
+      "english": "Dreary / Boring"
+    },
+    {
+      "vietnamese": "Chán nản",
+      "english": "Discouraged / Depressed"
+    },
+    {
+      "vietnamese": "Thất vọng",
+      "english": "Disappointed"
+    },
+    {
+      "vietnamese": "Tuyệt vọng",
+      "english": "Desperate"
+    },
+    {
+      "vietnamese": "Hy vọng",
+      "english": "Hope"
+    },
+    {
+      "vietnamese": "Mong đợi",
+      "english": "To look forward to"
+    },
+    {
+      "vietnamese": "Mong chờ",
+      "english": "To await / To hope for"
+    },
+    {
+      "vietnamese": "Trông mong",
+      "english": "To hope / To expect"
+    },
+    {
+      "vietnamese": "Trông chờ",
+      "english": "To rely on / To expect"
+    },
+    {
+      "vietnamese": "Đợi chờ",
+      "english": "To wait for"
+    },
+    {
+      "vietnamese": "Chờ đợi",
+      "english": "To wait for"
+    },
+    {
+      "vietnamese": "Chờ",
+      "english": "Wait"
+    },
+    {
+      "vietnamese": "Đợi",
+      "english": "Wait (Southern)"
+    },
+    {
+      "vietnamese": "Chờ chực",
+      "english": "To wait eagerly"
+    },
+    {
+      "vietnamese": "Đến",
+      "english": "To come / Arrive"
+    },
+    {
+      "vietnamese": "Tới",
+      "english": "To arrive (Southern)"
+    },
+    {
+      "vietnamese": "Về",
+      "english": "To return / Go home"
+    },
+    {
+      "vietnamese": "Đi",
+      "english": "Go"
+    },
+    {
+      "vietnamese": "Ra",
+      "english": "Go out / Exit"
+    },
+    {
+      "vietnamese": "Vào",
+      "english": "Enter"
+    },
+    {
+      "vietnamese": "Lên",
+      "english": "Go up / Board (vehicle)"
+    },
+    {
+      "vietnamese": "Xuống",
+      "english": "Go down / Get off"
+    },
+    {
+      "vietnamese": "Qua",
+      "english": "Cross / Pass"
+    },
+    {
+      "vietnamese": "Lại",
+      "english": "Come back / Again"
+    },
+    {
+      "vietnamese": "Lượn",
+      "english": "To wander / To cruise around"
+    },
+    {
+      "vietnamese": "Dạo",
+      "english": "To stroll"
+    },
+    {
+      "vietnamese": "Tản bộ",
+      "english": "To take a walk"
+    },
+    {
+      "vietnamese": "Đi bộ",
+      "english": "To walk"
+    },
+    {
+      "vietnamese": "Chạy",
+      "english": "To run"
+    },
+    {
+      "vietnamese": "Chạy xe",
+      "english": "To drive (vehicle)"
+    },
+    {
+      "vietnamese": "Lái xe",
+      "english": "To drive"
+    },
+    {
+      "vietnamese": "Đi xe",
+      "english": "To ride (vehicle)"
+    },
+    {
+      "vietnamese": "Đi xe máy",
+      "english": "To ride a motorbike"
+    },
+    {
+      "vietnamese": "Đi xe đạp",
+      "english": "To ride a bicycle"
+    },
+    {
+      "vietnamese": "Đi bộ",
+      "english": "To walk"
+    },
+    {
+      "vietnamese": "Đi tàu",
+      "english": "To take the train"
+    },
+    {
+      "vietnamese": "Đi máy bay",
+      "english": "To take the plane"
+    },
+    {
+      "vietnamese": "Đi thuyền",
+      "english": "To take a boat"
+    },
+    {
+      "vietnamese": "Đi đò",
+      "english": "To take a ferry"
+    },
+    {
+      "vietnamese": "Đò ngang",
+      "english": "Ferry crossing"
+    },
+    {
+      "vietnamese": "Qua sông",
+      "english": "Cross the river"
+    },
+    {
+      "vietnamese": "Qua đò",
+      "english": "Cross by ferry"
+    },
+    {
+      "vietnamese": "Lụt",
+      "english": "Flood"
+    },
+    {
+      "vietnamese": "Bão",
+      "english": "Storm"
+    },
+    {
+      "vietnamese": "Mưa",
+      "english": "Rain"
+    },
+    {
+      "vietnamese": "Nắng",
+      "english": "Sun / Sunny"
+    },
+    {
+      "vietnamese": "Gió",
+      "english": "Wind"
+    },
+    {
+      "vietnamese": "Rét",
+      "english": "Cold (weather)"
+    },
+    {
+      "vietnamese": "Nóng",
+      "english": "Hot"
+    },
+    {
+      "vietnamese": "Lạnh",
+      "english": "Cold"
+    },
+    {
+      "vietnamese": "Mát",
+      "english": "Cool"
+    },
+    {
+      "vietnamese": "Ấm",
+      "english": "Warm"
+    },
+    {
+      "vietnamese": "Dễ chịu",
+      "english": "Comfortable"
+    },
+    {
+      "vietnamese": "Khó chịu",
+      "english": "Uncomfortable"
+    },
+    {
+      "vietnamese": "Bực mình",
+      "english": "Annoyed"
+    },
+    {
+      "vietnamese": "Bực",
+      "english": "Annoying / Frustrating"
+    },
+    {
+      "vietnamese": "Tức",
+      "english": "Angry / Frustrated"
+    },
+    {
+      "vietnamese": "Tức giận",
+      "english": "Angry"
+    },
+    {
+      "vietnamese": "Tức tối",
+      "english": "Fuming"
+    },
+    {
+      "vietnamese": "Tức anh ách",
+      "english": "Extremely frustrated"
+    },
+    {
+      "vietnamese": "Cáu",
+      "english": "Irritated"
+    },
+    {
+      "vietnamese": "Cáu gắt",
+      "english": "Grumpy"
+    },
+    {
+      "vietnamese": "Càu nhàu",
+      "english": "To grumble"
+    },
+    {
+      "vietnamese": "Lằm bằm",
+      "english": "To mutter / To mumble"
+    },
+    {
+      "vietnamese": "Lẩm bẩm",
+      "english": "To murmur"
+    },
+    {
+      "vietnamese": "Thì thầm",
+      "english": "To whisper"
+    },
+    {
+      "vietnamese": "Nói thầm",
+      "english": "To speak quietly"
+    },
+    {
+      "vietnamese": "Nói nhỏ",
+      "english": "To speak softly"
+    },
+    {
+      "vietnamese": "Nói to",
+      "english": "To speak loudly"
+    },
+    {
+      "vietnamese": "La",
+      "english": "To shout / To yell"
+    },
+    {
+      "vietnamese": "La hét",
+      "english": "To scream"
+    },
+    {
+      "vietnamese": "Hét",
+      "english": "To shout"
+    },
+    {
+      "vietnamese": "Gào",
+      "english": "To yell / To roar"
+    },
+    {
+      "vietnamese": "Gào thét",
+      "english": "To scream"
+    },
+    {
+      "vietnamese": "Thét",
+      "english": "To shriek"
+    },
+    {
+      "vietnamese": "Rú",
+      "english": "To screech (like tires)"
+    },
+    {
+      "vietnamese": "Rú ga",
+      "english": "To rev the engine"
+    },
+    {
+      "vietnamese": "Phóng",
+      "english": "To accelerate / To speed"
+    },
+    {
+      "vietnamese": "Phóng nhanh",
+      "english": "To speed / Drive fast"
+    },
+    {
+      "vietnamese": "Chạy nhanh",
+      "english": "To run fast"
+    },
+    {
+      "vietnamese": "Chậm",
+      "english": "Slow"
+    },
+    {
+      "vietnamese": "Chậm chạp",
+      "english": "Slow / Sluggish"
+    },
+    {
+      "vietnamese": "Chậm rãi",
+      "english": "Slowly / Deliberately"
+    },
+    {
+      "vietnamese": "Từ từ",
+      "english": "Slowly / Take your time"
+    },
+    {
+      "vietnamese": "Nhanh",
+      "english": "Fast"
+    },
+    {
+      "vietnamese": "Nhanh nhẹn",
+      "english": "Quick / Agile"
+    },
+    {
+      "vietnamese": "Nhanh chóng",
+      "english": "Quickly"
+    },
+    {
+      "vietnamese": "Mau",
+      "english": "Quick / Fast"
+    },
+    {
+      "vietnamese": "Mau lẹ",
+      "english": "Quick / Swift"
+    },
+    {
+      "vietnamese": "Lẹ",
+      "english": "Fast (Southern)"
+    },
+    {
+      "vietnamese": "Lẹ làng",
+      "english": "Quickly"
+    },
+    {
+      "vietnamese": "Vội",
+      "english": "In a hurry"
+    },
+    {
+      "vietnamese": "Vội vàng",
+      "english": "Hasty"
+    },
+    {
+      "vietnamese": "Gấp",
+      "english": "Urgent"
+    },
+    {
+      "vietnamese": "Gấp gáp",
+      "english": "Rushed"
+    },
+    {
+      "vietnamese": "Hối hả",
+      "english": "Hurried"
+    },
+    {
+      "vietnamese": "Hối",
+      "english": "To urge / To hurry"
+    },
+    {
+      "vietnamese": "Thúc",
+      "english": "To urge / To push"
+    },
+    {
+      "vietnamese": "Giục",
+      "english": "To urge / To rush"
+    },
+    {
+      "vietnamese": "Thôi thúc",
+      "english": "To impel / To drive"
+    },
+    {
+      "vietnamese": "Thôi",
+      "english": "To stop / To give up / 'Whatever'"
+    },
+    {
+      "vietnamese": "Thôi nào",
+      "english": "Come on / Stop it"
+    },
+    {
+      "vietnamese": "Thôi đi",
+      "english": "Stop it / Cut it out"
+    },
+    {
+      "vietnamese": "Thôi kệ",
+      "english": "Whatever / Let it be"
+    },
+    {
+      "vietnamese": "Kệ đi",
+      "english": "Let it be / Forget it"
+    },
+    {
+      "vietnamese": "Kệ mẹ nó",
+      "english": "Screw it (vulgar)"
+    },
+    {
+      "vietnamese": "Mặc xác nó",
+      "english": "Leave it be / Let it rot"
+    },
+    {
+      "vietnamese": "Mặc kệ nó",
+      "english": "Ignore it / Don't care"
+    },
+    {
+      "vietnamese": "Bỏ đi",
+      "english": "Leave it / Throw it away / Forget it"
+    },
+    {
+      "vietnamese": "Bỏ qua",
+      "english": "Let it go / Skip"
+    },
+    {
+      "vietnamese": "Bỏ cuộc",
+      "english": "To quit / Give up"
+    },
+    {
+      "vietnamese": "Từ bỏ",
+      "english": "To abandon / Give up"
+    },
+    {
+      "vietnamese": "Bỏ rơi",
+      "english": "To abandon / Desert"
+    },
+    {
+      "vietnamese": "Bỏ mặc",
+      "english": "To abandon / Leave alone"
+    },
+    {
+      "vietnamese": "Bỏ xó",
+      "english": "To abandon / Throw in a corner"
+    },
+    {
+      "vietnamese": "Xó nhà",
+      "english": "Corner of the house"
+    },
+    {
+      "vietnamese": "Góc",
+      "english": "Corner"
+    },
+    {
+      "vietnamese": "Góc khuất",
+      "english": "Hidden corner / Dark corner"
+    },
+    {
+      "vietnamese": "Góc tối",
+      "english": "Dark corner"
+    },
+    {
+      "vietnamese": "Tối",
+      "english": "Dark"
+    },
+    {
+      "vietnamese": "Sáng",
+      "english": "Bright / Light"
+    },
+    {
+      "vietnamese": "Sáng sủa",
+      "english": "Bright / Cheerful"
+    },
+    {
+      "vietnamese": "Sáng suốt",
+      "english": "Clear-sighted / Wise"
+    },
+    {
+      "vietnamese": "Sáng dạ",
+      "english": "Bright / Intelligent"
+    },
+    {
+      "vietnamese": "Thông minh",
+      "english": "Intelligent"
+    },
+    {
+      "vietnamese": "Thông thái",
+      "english": "Wise / Erudite"
+    },
+    {
+      "vietnamese": "Uyên bác",
+      "english": "Learned / Erudite"
+    },
+    {
+      "vietnamese": "Học rộng",
+      "english": "Widely learned"
+    },
+    {
+      "vietnamese": "Hiểu biết",
+      "english": "Knowledgeable"
+    },
+    {
+      "vietnamese": "Biết",
+      "english": "Know"
+    },
+    {
+      "vietnamese": "Biết tuốt",
+      "english": "Know-it-all"
+    },
+    {
+      "vietnamese": "Biết hết",
+      "english": "Know everything"
+    },
+    {
+      "vietnamese": "Biết rồi",
+      "english": "Already know / I know"
+    },
+    {
+      "vietnamese": "Biết mà",
+      "english": "I knew it"
+    },
+    {
+      "vietnamese": "Biết đâu",
+      "english": "Who knows / Maybe"
+    },
+    {
+      "vietnamese": "Biết chết liền",
+      "english": "Know nothing / Have no idea (lit. know and die immediately)"
+    },
+    {
+      "vietnamese": "Biết chết",
+      "english": "Have no idea what to do"
+    },
+    {
+      "vietnamese": "Không biết",
+      "english": "Don't know"
+    },
+    {
+      "vietnamese": "Đâu biết",
+      "english": "Didn't know"
+    },
+    {
+      "vietnamese": "Nào biết",
+      "english": "How would I know"
+    },
+    {
+      "vietnamese": "Ai biết",
+      "english": "Who knows"
+    },
+    {
+      "vietnamese": "Có ai biết đâu",
+      "english": "Nobody knows"
+    },
+    {
+      "vietnamese": "Làm sao biết",
+      "english": "How could I know"
+    },
+    {
+      "vietnamese": "Làm sao",
+      "english": "How / What to do"
+    },
+    {
+      "vietnamese": "Làm sao đây",
+      "english": "What to do now"
+    },
+    {
+      "vietnamese": "Làm thế nào",
+      "english": "How / In what way"
+    },
+    {
+      "vietnamese": "Làm gì",
+      "english": "Do what"
+    },
+    {
+      "vietnamese": "Làm gì đó",
+      "english": "Doing something"
+    },
+    {
+      "vietnamese": "Đang làm gì",
+      "english": "What are you doing"
+    },
+    {
+      "vietnamese": "Đi đâu",
+      "english": "Where are you going"
+    },
+    {
+      "vietnamese": "Đi đâu đó",
+      "english": "Going somewhere"
+    },
+    {
+      "vietnamese": "Đi đâu đấy",
+      "english": "Where are you off to"
+    },
+    {
+      "vietnamese": "Ở đâu",
+      "english": "Where (location)"
+    },
+    {
+      "vietnamese": "Đâu",
+      "english": "Where (question word) / Not at all"
+    },
+    {
+      "vietnamese": "Đâu có",
+      "english": "Not at all / No way"
+    },
+    {
+      "vietnamese": "Đâu nào",
+      "english": "No way / Not at all"
+    },
+    {
+      "vietnamese": "Đâu mà",
+      "english": "No way / Impossible"
+    },
+    {
+      "vietnamese": "Đâu phải",
+      "english": "It's not that"
+    },
+    {
+      "vietnamese": "Phải không",
+      "english": "Right? / Isn't it?"
+    },
+    {
+      "vietnamese": "Phải rồi",
+      "english": "That's right"
+    },
+    {
+      "vietnamese": "Đúng",
+      "english": "Correct"
+    },
+    {
+      "vietnamese": "Đúng rồi",
+      "english": "That's right"
+    },
+    {
+      "vietnamese": "Đúng vậy",
+      "english": "Correct / Exactly"
+    },
+    {
+      "vietnamese": "Chuẩn",
+      "english": "Correct / Accurate (slang)"
+    },
+    {
+      "vietnamese": "Chuẩn cơm mẹ nấu",
+      "english": "Absolutely correct (slang, lit. standard like mom's cooking)"
+    },
+    {
+      "vietnamese": "Chuẩn không cần chỉnh",
+      "english": "Perfect / No need to adjust"
+    },
+    {
+      "vietnamese": "Chuẩn men",
+      "english": "Perfect (teen slang)"
+    },
+    {
+      "vietnamese": "Ngon",
+      "english": "Delicious / Good (slang for anything good)"
+    },
+    {
+      "vietnamese": "Ngon lành",
+      "english": "Delicious / Good"
+    },
+    {
+      "vietnamese": "Ngon cơm",
+      "english": "Good appetite / Enjoy your meal"
+    },
+    {
+      "vietnamese": "Ăn ngon",
+      "english": "Eat well / Enjoy your meal"
+    },
+    {
+      "vietnamese": "Ăn",
+      "english": "Eat"
+    },
+    {
+      "vietnamese": "Ăn uống",
+      "english": "Eating and drinking"
+    },
+    {
+      "vietnamese": "Ăn nhậu",
+      "english": "To eat and drink (alcohol)"
+    },
+    {
+      "vietnamese": "Nhậu nhẹt",
+      "english": "To party / To drink heavily"
+    },
+    {
+      "vietnamese": "Nhậu say",
+      "english": "Drunk"
+    },
+    {
+      "vietnamese": "Say xỉn",
+      "english": "Drunk"
+    },
+    {
+      "vietnamese": "Say mèm",
+      "english": "Dead drunk"
+    },
+    {
+      "vietnamese": "Say khướt",
+      "english": "Completely drunk"
+    },
+    {
+      "vietnamese": "Say như điếu đổ",
+      "english": "Drunk as a skunk"
+    },
+    {
+      "vietnamese": "Tỉnh",
+      "english": "Sober / Awake"
+    },
+    {
+      "vietnamese": "Tỉnh rượu",
+      "english": "Sober up"
+    },
+    {
+      "vietnamese": "Tỉnh ngủ",
+      "english": "Awake"
+    },
+    {
+      "vietnamese": "Ngủ",
+      "english": "Sleep"
+    },
+    {
+      "vietnamese": "Ngủ gục",
+      "english": "Fall asleep (unintentionally)"
+    },
+    {
+      "vietnamese": "Ngủ quên",
+      "english": "Sleep in / Oversleep"
+    },
+    {
+      "vietnamese": "Ngủ nướng",
+      "english": "Sleep in / Stay in bed"
+    },
+    {
+      "vietnamese": "Ngủ trưa",
+      "english": "Nap / Siesta"
+    },
+    {
+      "vietnamese": "Ngủ ngày",
+      "english": "Day sleep / Sleep all day"
+    },
+    {
+      "vietnamese": "Thức",
+      "english": "Stay awake / Wake up"
+    },
+    {
+      "vietnamese": "Thức khuya",
+      "english": "Stay up late"
+    },
+    {
+      "vietnamese": "Thức đêm",
+      "english": "Stay up all night"
+    },
+    {
+      "vietnamese": "Thức trắng đêm",
+      "english": "Stay up all night"
+    },
+    {
+      "vietnamese": "Mất ngủ",
+      "english": "Insomnia / Can't sleep"
+    },
+    {
+      "vietnamese": "Ngủ được",
+      "english": "Can sleep"
+    },
+    {
+      "vietnamese": "Không ngủ được",
+      "english": "Can't sleep"
+    },
+    {
+      "vietnamese": "Mơ",
+      "english": "Dream"
+    },
+    {
+      "vietnamese": "Mơ mộng",
+      "english": "Daydream / Dreamy"
+    },
+    {
+      "vietnamese": "Mộng mơ",
+      "english": "Dreamy / Romantic"
+    },
+    {
+      "vietnamese": "Mộng tưởng",
+      "english": "Illusion / Fantasy"
+    },
+    {
+      "vietnamese": "Ảo mộng",
+      "english": "Illusion"
+    },
+    {
+      "vietnamese": "Ảo tưởng",
+      "english": "Delusion"
+    },
+    {
+      "vietnamese": "Tưởng tượng",
+      "english": "Imagine"
+    },
+    {
+      "vietnamese": "Tưởng",
+      "english": "Thought / Thought that"
+    },
+    {
+      "vietnamese": "Tưởng gì",
+      "english": "What did you think"
+    },
+    {
+      "vietnamese": "Tưởng đâu",
+      "english": "Thought that"
+    },
+    {
+      "vietnamese": "Cứ tưởng",
+      "english": "Kept thinking"
+    },
+    {
+      "vietnamese": "Ngỡ",
+      "english": "Thought mistakenly"
+    },
+    {
+      "vietnamese": "Ngỡ là",
+      "english": "Thought it was"
+    },
+    {
+      "vietnamese": "Ngỡ ngàng",
+      "english": "Surprised / Startled"
+    },
+    {
+      "vietnamese": "Ngạc nhiên",
+      "english": "Surprised"
+    },
+    {
+      "vietnamese": "Bất ngờ",
+      "english": "Unexpected / Surprise"
+    },
+    {
+      "vietnamese": "Sửng sốt",
+      "english": "Stunned / Shocked"
+    },
+    {
+      "vietnamese": "Kinh ngạc",
+      "english": "Astonished"
+    },
+    {
+      "vietnamese": "Kinh hãi",
+      "english": "Horrified"
+    },
+    {
+      "vietnamese": "Hãi",
+      "english": "Scared / Terrified"
+    },
+    {
+      "vietnamese": "Hãi hùng",
+      "english": "Terrifying"
+    },
+    {
+      "vietnamese": "Sợ",
+      "english": "Afraid"
+    },
+    {
+      "vietnamese": "Sợ hãi",
+      "english": "Fearful"
+    },
+    {
+      "vietnamese": "Khiếp sợ",
+      "english": "Terrified"
+    },
+    {
+      "vietnamese": "Khiếp",
+      "english": "Scary / Intense"
+    },
+    {
+      "vietnamese": "Khiếp vía",
+      "english": "Scary / Frightening"
+    },
+    {
+      "vietnamese": "Hết hồn",
+      "english": "Startled / Scared to death"
+    },
+    {
+      "vietnamese": "Hết vía",
+      "english": "Scared stiff"
+    },
+    {
+      "vietnamese": "Mất hồn",
+      "english": "Lost one's soul / Shocked"
+    },
+    {
+      "vietnamese": "Mất vía",
+      "english": "Scared to death"
+    },
+    {
+      "vietnamese": "Vía",
+      "english": "Soul / Spirit"
+    },
+    {
+      "vietnamese": "Hồn",
+      "english": "Soul"
+    },
+    {
+      "vietnamese": "Linh hồn",
+      "english": "Soul / Spirit"
+    },
+    {
+      "vietnamese": "Ma",
+      "english": "Ghost"
+    },
+    {
+      "vietnamese": "Quỷ",
+      "english": "Devil / Demon"
+    },
+    {
+      "vietnamese": "Thần",
+      "english": "God / Deity"
+    },
+    {
+      "vietnamese": "Thánh",
+      "english": "Saint / Holy"
+    },
+    {
+      "vietnamese": "Phật",
+      "english": "Buddha"
+    },
+    {
+      "vietnamese": "Trời",
+      "english": "Sky / God / Heaven"
+    },
+    {
+      "vietnamese": "Trời ơi",
+      "english": "Oh my god / Oh heavens"
+    },
+    {
+      "vietnamese": "Trời đất",
+      "english": "Oh heavens / Goodness"
+    },
+    {
+      "vietnamese": "Trời ơi đất hỡi",
+      "english": "Oh my god (dramatic)"
+    },
+    {
+      "vietnamese": "Chúa ơi",
+      "english": "Oh god (Christian)"
+    },
+    {
+      "vietnamese": "Lạy chúa",
+      "english": "Oh lord (Christian)"
+    },
+    {
+      "vietnamese": "Lạy",
+      "english": "To pray / To plead (dramatic expression)"
+    },
+    {
+      "vietnamese": "Lạy hồn",
+      "english": "Oh my soul (expression of exasperation)"
+    },
+    {
+      "vietnamese": "Lạy trời",
+      "english": "Pray to heavens"
+    },
+    {
+      "vietnamese": "Lạy phật",
+      "english": "Pray to Buddha"
+    }
+  ]
+}

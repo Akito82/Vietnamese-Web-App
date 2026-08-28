@@ -1,0 +1,302 @@
+[
+  {
+    "question": "What is the name of the Vietnamese standard dictionary, similar to the Oxford English Dictionary?",
+    "right": "Từ điển tiếng Việt (Hoàng Phê)",
+    "wrong": "Đại Nam Quấc Âm Tự Vị",
+    "wrong2": "Việt Nam Tự Điển"
+  },
+  {
+    "question": "Who is considered the great national poet of Vietnam?",
+    "right": "Nguyễn Du",
+    "wrong": "Hồ Xuân Hương",
+    "wrong2": "Xuân Diệu"
+  },
+  {
+    "question": "How many tones are there in the Vietnamese language?",
+    "right": "6",
+    "wrong": "5",
+    "wrong2": "8"
+  },
+  {
+    "question": "Which language family does Vietnamese belong to?",
+    "right": "Austroasiatic",
+    "wrong": "Tai-Kadai",
+    "wrong2": "Sino-Tibetan"
+  },
+  {
+    "question": "What writing system was used for Vietnamese before the Latin alphabet?",
+    "right": "Chữ Nôm",
+    "wrong": "Chữ Hán",
+    "wrong2": "Chữ Thái"
+  },
+  {
+    "question": "Who is credited with creating the modern Vietnamese alphabet?",
+    "right": "Alexandre de Rhodes",
+    "wrong": "Francisco de Pina",
+    "wrong2": "Nguyễn Trường Tộ"
+  },
+  {
+    "question": "What does the word 'phở' (Pho) originally refer to?",
+    "right": "Noodle soup",
+    "wrong": "Rice paper",
+    "wrong2": "Fish sauce"
+  },
+  {
+    "question": "Which of these is NOT a Vietnamese pronoun?",
+    "right": "Watashi",
+    "wrong": "Tôi",
+    "wrong2": "Bạn"
+  },
+  {
+    "question": "How many basic vowels does the Vietnamese alphabet have?",
+    "right": "12",
+    "wrong": "10",
+    "wrong2": "14"
+  },
+  {
+    "question": "What is the Vietnamese word for 'dictionary'?",
+    "right": "Từ điển",
+    "wrong": "Sách giáo khoa",
+    "wrong2": "Ngữ pháp"
+  },
+  {
+    "question": "Which Vietnamese emperor moved the capital to Hanoi (Thăng Long)?",
+    "right": "Lý Thái Tổ",
+    "wrong": "Trần Hưng Đạo",
+    "wrong2": "Lê Lợi"
+  },
+  {
+    "question": "What does the tone mark 'dấu sắc' (´) do to a vowel?",
+    "right": "Raises the pitch",
+    "wrong": "Lowers the pitch",
+    "wrong2": "Makes it longer"
+  },
+  {
+    "question": "Which tone is represented by a question mark (?) above the vowel?",
+    "right": "Dấu hỏi",
+    "wrong": "Dấu ngã",
+    "wrong2": "Dấu nặng"
+  },
+  {
+    "question": "What is the Vietnamese word for 'thank you'?",
+    "right": "Cảm ơn",
+    "wrong": "Xin chào",
+    "wrong2": "Tạm biệt"
+  },
+  {
+    "question": "How many consonants are there in the Vietnamese alphabet?",
+    "right": "17",
+    "wrong": "20",
+    "wrong2": "15"
+  },
+  {
+    "question": "What is the most spoken language in Vietnam?",
+    "right": "Vietnamese",
+    "wrong": "English",
+    "wrong2": "French"
+  },
+  {
+    "question": "What year did Vietnam adopt the Latin-based alphabet (Quốc Ngữ)?",
+    "right": "1945",
+    "wrong": "1919",
+    "wrong2": "1954"
+  },
+  {
+    "question": "What does the word 'cảm ơn' literally translate to?",
+    "right": "Feel favor",
+    "wrong": "Good heart",
+    "wrong2": "Thank you"
+  },
+  {
+    "question": "Which Vietnamese region has the most distinct dialect?",
+    "right": "Southern",
+    "wrong": "Northern",
+    "wrong2": "Central"
+  },
+  {
+    "question": "What is the Vietnamese New Year called?",
+    "right": "Tết Nguyên Đán",
+    "wrong": "Tết Trung Thu",
+    "wrong2": "Lễ Vu Lan"
+  },
+  {
+    "question": "How do you say 'I love you' in Vietnamese?",
+    "right": "Anh yêu em",
+    "wrong": "Tôi thích bạn",
+    "wrong2": "Em nhớ anh"
+  },
+  {
+    "question": "What is the Vietnamese word for 'school'?",
+    "right": "Trường học",
+    "wrong": "Lớp học",
+    "wrong2": "Thư viện"
+  },
+  {
+    "question": "Which tone is represented by a dot (.) below the vowel?",
+    "right": "Dấu nặng",
+    "wrong": "Dấu huyền",
+    "wrong2": "Dấu sắc"
+  },
+  {
+    "question": "What does 'xin chào' mean?",
+    "right": "Hello",
+    "wrong": "Goodbye",
+    "wrong2": "Thank you"
+  },
+  {
+    "question": "How many people speak Vietnamese worldwide?",
+    "right": "85 million",
+    "wrong": "60 million",
+    "wrong2": "100 million"
+  },
+  {
+    "question": "Which European country colonized Vietnam and influenced its language?",
+    "right": "France",
+    "wrong": "Portugal",
+    "wrong2": "Netherlands"
+  },
+  {
+    "question": "What is the Vietnamese word for 'English' (the language)?",
+    "right": "Tiếng Anh",
+    "wrong": "Tiếng Mỹ",
+    "wrong2": "Anh ngữ"
+  },
+  {
+    "question": "Which of these is a Vietnamese surname?",
+    "right": "Nguyễn",
+    "wrong": "Kim",
+    "wrong2": "Park"
+  },
+  {
+    "question": "What percentage of Vietnamese people have the surname Nguyễn?",
+    "right": "40%",
+    "wrong": "20%",
+    "wrong2": "60%"
+  },
+  {
+    "question": "What is the Vietnamese word for 'mother'?",
+    "right": "Mẹ",
+    "wrong": "Bố",
+    "wrong2": "Chị"
+  },
+  {
+    "question": "What is the Vietnamese word for 'father'?",
+    "right": "Bố",
+    "wrong": "Mẹ",
+    "wrong2": "Anh"
+  },
+  {
+    "question": "Which Vietnamese poet wrote 'The Tale of Kiều'?",
+    "right": "Nguyễn Du",
+    "wrong": "Hồ Xuân Hương",
+    "wrong2": "Bà Huyện Thanh Quan"
+  },
+  {
+    "question": "What does the word 'bánh mì' refer to?",
+    "right": "Bread/Sandwich",
+    "wrong": "Cake",
+    "wrong2": "Rice"
+  },
+  {
+    "question": "What is the Vietnamese word for 'water'?",
+    "right": "Nước",
+    "wrong": "Lửa",
+    "wrong2": "Đất"
+  },
+  {
+    "question": "What is the Vietnamese word for 'rice'?",
+    "right": "Cơm",
+    "wrong": "Phở",
+    "wrong2": "Bún"
+  },
+  {
+    "question": "Which tone is represented by a tilde (~) above the vowel?",
+    "right": "Dấu ngã",
+    "wrong": "Dấu hỏi",
+    "wrong2": "Dấu sắc"
+  },
+  {
+    "question": "What is the Vietnamese word for 'hello' when answering the phone?",
+    "right": "A lô",
+    "wrong": "Xin chào",
+    "wrong2": "Chào bạn"
+  },
+  {
+    "question": "How do you say 'goodbye' in Vietnamese?",
+    "right": "Tạm biệt",
+    "wrong": "Xin chào",
+    "wrong2": "Cảm ơn"
+  },
+  {
+    "question": "What is the Vietnamese word for 'teacher'?",
+    "right": "Giáo viên",
+    "wrong": "Học sinh",
+    "wrong2": "Sinh viên"
+  },
+  {
+    "question": "Which Vietnamese emperor is known for repelling Mongol invasions?",
+    "right": "Trần Hưng Đạo",
+    "wrong": "Lý Thường Kiệt",
+    "wrong2": "Quang Trung"
+  },
+  {
+    "question": "What does the word 'Việt Nam' literally mean?",
+    "right": "Viet South",
+    "wrong": "People of the South",
+    "wrong2": "Dragon Land"
+  },
+  {
+    "question": "Which of these is a Vietnamese folk instrument?",
+    "right": "Đàn bầu",
+    "wrong": "Koto",
+    "wrong2": "Gayageum"
+  },
+  {
+    "question": "What is the Vietnamese word for 'one'?",
+    "right": "Một",
+    "wrong": "Hai",
+    "wrong2": "Ba"
+  },
+  {
+    "question": "What is the Vietnamese word for 'two'?",
+    "right": "Hai",
+    "wrong": "Một",
+    "wrong2": "Bốn"
+  },
+  {
+    "question": "What does the word 'áo dài' refer to?",
+    "right": "Traditional Vietnamese dress",
+    "wrong": "Rice hat",
+    "wrong2": "Silk scarf"
+  },
+  {
+    "question": "Which Vietnamese festival celebrates the full moon of the 8th month?",
+    "right": "Tết Trung Thu",
+    "wrong": "Tết Nguyên Đán",
+    "wrong2": "Giỗ Tổ Hùng Vương"
+  },
+  {
+    "question": "What is the Vietnamese word for 'student'?",
+    "right": "Học sinh",
+    "wrong": "Giáo viên",
+    "wrong2": "Bác sĩ"
+  },
+  {
+    "question": "How many letters are in the Vietnamese alphabet?",
+    "right": "29",
+    "wrong": "26",
+    "wrong2": "32"
+  },
+  {
+    "question": "What is the Vietnamese word for 'delicious'?",
+    "right": "Ngon",
+    "wrong": "Dở",
+    "wrong2": "Mặn"
+  },
+  {
+    "question": "Which Vietnamese hero defeated the Qing army in 1789?",
+    "right": "Quang Trung",
+    "wrong": "Lý Thái Tổ",
+    "wrong2": "Trần Nhân Tông"
+  }
+]

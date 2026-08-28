@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "german": "bã",
+    "english": "(1) waste, residue; (2) exhausted",
+    "example": "",
+    "added_date": "2026-02-16 22:53:47",
+    "learning_level": 0,
+    "correct_count": 1,
+    "wrong_count": 1
+  },
+  {
+    "id": 2,
+    "german": "bì",
+    "english": "(1) to compare; (2) skin, derma, peel, envelope, bag; (3) tired, exhausted, sound asleep",
+    "example": "Nó không bì được với tôi.",
+    "added_date": "2026-02-16 22:54:02",
+    "learning_level": 0,
+    "correct_count": 0,
+    "wrong_count": 3
+  },
+  {
+    "id": 3,
+    "german": "bì phạp",
+    "english": "tired, worn out, exhausted",
+    "example": "",
+    "added_date": "2026-02-16 22:54:09",
+    "learning_level": 0,
+    "correct_count": 0,
+    "wrong_count": 0
+  },
+  {
+    "id": 4,
+    "german": "Voi",
+    "english": "elephant",
+    "example": "",
+    "added_date": "2026-02-17 16:49:20",
+    "learning_level": 2,
+    "correct_count": 2,
+    "wrong_count": 0
+  },
+  {
+    "id": 5,
+    "german": "xanh",
+    "english": "blue",
+    "example": "",
+    "added_date": "2026-08-28 10:31:32",
+    "learning_level": 0,
+    "correct_count": 0,
+    "wrong_count": 0
+  }
+]
